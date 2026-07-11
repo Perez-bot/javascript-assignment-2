@@ -1,0 +1,41 @@
+:root {
+    --color-bg: #000;
+    --color-text: #fff;
+    --color-text-card: #000;
+    --font-display: "Sora", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+}
+
+ body {
+    background-color:  var(--color-bg) ;
+    color: var(--color-text);
+    font-family: var(--font-body);
+ }
+
+ header {
+    border-bottom: 1px solid #fff;
+ }
+ #card{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding-left: 50px;
+ }
+.card-img-top{
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+ul{
+    list-style: none;
+    color: var(--color-text-card);
+    font-family: var(--font-display);
+}
+
+@media (max-width:760px){
+
+}
